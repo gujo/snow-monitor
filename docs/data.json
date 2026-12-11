@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T00:52:19.247Z",
+  "timestamp": "2026-12-11T15:56:53.618Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.5065202713012695,
+          "generationtime_ms": 0.47004222869873047,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T01:45",
+            "time": "2026-12-11T16:45",
             "interval": 900,
-            "temperature_2m": 1.4,
-            "apparent_temperature": -2.4,
+            "temperature_2m": 2.6,
+            "apparent_temperature": -2.1,
             "snowfall": 0,
-            "snow_depth": 0.56,
-            "weather_code": 61,
-            "wind_speed_10m": 9.4,
-            "wind_gusts_10m": 22.3
+            "snow_depth": 0.73,
+            "weather_code": 0,
+            "wind_speed_10m": 11.3,
+            "wind_gusts_10m": 20.5
           },
           "daily_units": {
             "time": "iso8601",
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.4189014434814453,
+          "generationtime_ms": 0.7365942001342773,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T01:45",
+            "time": "2026-12-11T16:45",
             "interval": 900,
-            "temperature_2m": -2,
-            "apparent_temperature": -6.4,
+            "temperature_2m": -0.9,
+            "apparent_temperature": -5.3,
             "snowfall": 0,
-            "snow_depth": 0.65,
-            "weather_code": 85,
-            "wind_speed_10m": 11.1,
-            "wind_gusts_10m": 22
+            "snow_depth": 0.84,
+            "weather_code": 0,
+            "wind_speed_10m": 7.6,
+            "wind_gusts_10m": 15.1
           },
           "daily_units": {
             "time": "iso8601",
@@ -137,14 +137,14 @@
               0,
               0,
               0,
-              0
+              16.45
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.39315223693847656,
+          "generationtime_ms": 0.34809112548828125,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T01:45",
+            "time": "2026-12-11T16:45",
             "interval": 900,
-            "temperature_2m": -5.6,
-            "apparent_temperature": -15.6,
+            "temperature_2m": -4,
+            "apparent_temperature": -11.3,
             "snowfall": 0,
-            "snow_depth": 0.8,
-            "weather_code": 85,
-            "wind_speed_10m": 47.7,
-            "wind_gusts_10m": 103.7
+            "snow_depth": 1.09,
+            "weather_code": 0,
+            "wind_speed_10m": 25.2,
+            "wind_gusts_10m": 90.4
           },
           "daily_units": {
             "time": "iso8601",
@@ -194,20 +194,20 @@
               0,
               1.54,
               0,
-              0.14,
-              1.68,
+              0,
+              0.91,
               0,
               0,
-              0
+              11.27
             ]
           }
         }
       },
       "lifts": {
-        "liftsOpen": 10,
+        "liftsOpen": 1,
         "liftsTotal": 10,
-        "runsOpen": 10,
-        "runsTotal": 18,
+        "runsOpen": null,
+        "runsTotal": null,
         "kmOpen": null,
         "baseDepth": null,
         "summitDepth": null,
@@ -221,11 +221,11 @@
           },
           {
             "name": "CREST-ALPE OSTAFA III",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "ALPE OSTAFA-COLLE SAREZZA II",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "LAGO CIARCERIO-ALPE BELVEDERE",
@@ -245,7 +245,7 @@
           },
           {
             "name": "BETTAFORCA",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "CHAMPOLUC-CREST",
@@ -257,7 +257,7 @@
           },
           {
             "name": "SANTANNA-BETTAFORCA",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "STAFAL-SANTANNA",
@@ -281,7 +281,7 @@
           },
           {
             "name": "GABIET-PASSO DEI SALATI",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "PASSO DEI SALATI-INDREN",
@@ -293,7 +293,7 @@
           },
           {
             "name": "PIANALUNGA-CIMALEGNA-SALAT",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "ALAGNA-PIANALUNGA",
@@ -317,7 +317,7 @@
           },
           {
             "name": "CIMALEGNA-SALATI",
-            "status": "closed"
+            "status": "open"
           }
         ],
         "pistes": [
@@ -339,7 +339,7 @@
           },
           {
             "name": "DEL COLLE",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "DEI LARICI",
@@ -359,15 +359,15 @@
           },
           {
             "name": "SAREZZA",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "SAREZZA-CONTENERY",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "BELVEDERE",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "CIOSAL",
@@ -383,7 +383,7 @@
           },
           {
             "name": "PISTONE BETTA",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "NERA",
@@ -427,7 +427,7 @@
           },
           {
             "name": "SALATI",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "SNOW PARK CASTORE",
@@ -439,7 +439,7 @@
           },
           {
             "name": "PASSO DEI SALATI",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "JOLANDA parte bassa",
@@ -455,15 +455,15 @@
           },
           {
             "name": "OLEN",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "CIMALEGNA",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "BODWITCH",
-            "status": "evaluating"
+            "status": "open"
           },
           {
             "name": "MULLERO COMPETITION",

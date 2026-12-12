@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T15:56:53.618Z",
+  "timestamp": "2026-12-12T07:59:05.287Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.47004222869873047,
+          "generationtime_ms": 0.6377696990966797,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T16:45",
+            "time": "2026-12-12T08:45",
             "interval": 900,
-            "temperature_2m": 2.6,
-            "apparent_temperature": -2.1,
+            "temperature_2m": -6.4,
+            "apparent_temperature": -10.7,
             "snowfall": 0,
-            "snow_depth": 0.73,
+            "snow_depth": 0.74,
             "weather_code": 0,
-            "wind_speed_10m": 11.3,
-            "wind_gusts_10m": 20.5
+            "wind_speed_10m": 5.6,
+            "wind_gusts_10m": 11.2
           },
           "daily_units": {
             "time": "iso8601",
@@ -55,7 +55,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-08",
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
@@ -64,7 +63,8 @@
               "2026-12-14",
               "2026-12-15",
               "2026-12-16",
-              "2026-12-17"
+              "2026-12-17",
+              "2026-12-18"
             ],
             "snowfall_sum": [
               0,
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.7365942001342773,
+          "generationtime_ms": 0.7863044738769531,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T16:45",
+            "time": "2026-12-12T08:45",
             "interval": 900,
-            "temperature_2m": -0.9,
-            "apparent_temperature": -5.3,
+            "temperature_2m": -6.4,
+            "apparent_temperature": -11.2,
             "snowfall": 0,
-            "snow_depth": 0.84,
+            "snow_depth": 0.86,
             "weather_code": 0,
-            "wind_speed_10m": 7.6,
-            "wind_gusts_10m": 15.1
+            "wind_speed_10m": 6.9,
+            "wind_gusts_10m": 13
           },
           "daily_units": {
             "time": "iso8601",
@@ -116,7 +116,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-08",
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
@@ -125,10 +124,10 @@
               "2026-12-14",
               "2026-12-15",
               "2026-12-16",
-              "2026-12-17"
+              "2026-12-17",
+              "2026-12-18"
             ],
             "snowfall_sum": [
-              0,
               0,
               0,
               1.4,
@@ -137,14 +136,15 @@
               0,
               0,
               0,
-              16.45
+              0.77,
+              26.74
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.34809112548828125,
+          "generationtime_ms": 1.021265983581543,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-11T16:45",
+            "time": "2026-12-12T08:45",
             "interval": 900,
-            "temperature_2m": -4,
-            "apparent_temperature": -11.3,
+            "temperature_2m": -7.9,
+            "apparent_temperature": -13.3,
             "snowfall": 0,
-            "snow_depth": 1.09,
+            "snow_depth": 1.07,
             "weather_code": 0,
-            "wind_speed_10m": 25.2,
-            "wind_gusts_10m": 90.4
+            "wind_speed_10m": 9.8,
+            "wind_gusts_10m": 29.5
           },
           "daily_units": {
             "time": "iso8601",
@@ -177,7 +177,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-08",
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
@@ -186,19 +185,20 @@
               "2026-12-14",
               "2026-12-15",
               "2026-12-16",
-              "2026-12-17"
+              "2026-12-17",
+              "2026-12-18"
             ],
             "snowfall_sum": [
-              0,
               0,
               0,
               1.54,
               0,
               0,
-              0.91,
+              0.35,
               0,
               0,
-              11.27
+              0.28,
+              17.92
             ]
           }
         }
@@ -289,7 +289,7 @@
           },
           {
             "name": "MOOS",
-            "status": "open"
+            "status": "evaluating"
           },
           {
             "name": "PIANALUNGA-CIMALEGNA-SALAT",
@@ -331,7 +331,7 @@
           },
           {
             "name": "DEL MONTE",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "LIAISON",
@@ -391,7 +391,7 @@
           },
           {
             "name": "DIRETTA STAFAL",
-            "status": "open"
+            "status": "evaluating"
           },
           {
             "name": "CHAMOIS",
@@ -480,8 +480,8 @@
         "label": "High",
         "color": "#F44336",
         "emoji": "🔴",
-        "validFrom": "2026-12-10T16:00:00Z",
-        "validTo": "2026-12-11T16:00:00Z",
+        "validFrom": "2026-12-11T16:00:00Z",
+        "validTo": "2026-12-12T16:00:00Z",
         "source": "EUREGIO (Tyrol-Trentino)",
         "url": "https://avalanche.report"
       },

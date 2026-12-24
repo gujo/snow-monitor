@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T14:23:01.610Z",
+  "timestamp": "2026-12-24T20:04:30.463Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.3147125244140625,
+          "generationtime_ms": 1.0001659393310547,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-24T15:15",
+            "time": "2026-12-24T21:00",
             "interval": 900,
-            "temperature_2m": 6.9,
-            "apparent_temperature": -4,
+            "temperature_2m": 7.1,
+            "apparent_temperature": 0.6,
             "snowfall": 0,
             "snow_depth": 0.69,
             "weather_code": 3,
-            "wind_speed_10m": 54.7,
-            "wind_gusts_10m": 112.7
+            "wind_speed_10m": 22.8,
+            "wind_gusts_10m": 68.8
           },
           "daily_units": {
             "time": "iso8601",
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.2853870391845703,
+          "generationtime_ms": 0.7544755935668945,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-24T15:15",
+            "time": "2026-12-24T21:00",
             "interval": 900,
-            "temperature_2m": 3.4,
-            "apparent_temperature": -6.9,
+            "temperature_2m": 3.5,
+            "apparent_temperature": -1.2,
             "snowfall": 0,
-            "snow_depth": 0.82,
+            "snow_depth": 0.81,
             "weather_code": 3,
-            "wind_speed_10m": 48.6,
-            "wind_gusts_10m": 101.2
+            "wind_speed_10m": 8.8,
+            "wind_gusts_10m": 22
           },
           "daily_units": {
             "time": "iso8601",
@@ -134,8 +134,8 @@
               0,
               0,
               0,
-              0,
-              0,
+              0.14,
+              0.49,
               0,
               0.21
             ]
@@ -144,7 +144,7 @@
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.2859830856323242,
+          "generationtime_ms": 0.8199214935302734,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-24T15:15",
+            "time": "2026-12-24T21:00",
             "interval": 900,
-            "temperature_2m": -1,
-            "apparent_temperature": -16.4,
+            "temperature_2m": -1.3,
+            "apparent_temperature": -14,
             "snowfall": 0,
-            "snow_depth": 1.01,
+            "snow_depth": 1,
             "weather_code": 3,
-            "wind_speed_10m": 83.7,
-            "wind_gusts_10m": 144
+            "wind_speed_10m": 63,
+            "wind_gusts_10m": 154.1
           },
           "daily_units": {
             "time": "iso8601",
@@ -195,8 +195,8 @@
               0,
               0,
               0,
-              0,
-              0,
+              0.07,
+              0.14,
               0,
               1.75
             ]
@@ -217,15 +217,15 @@
         "lifts": [
           {
             "name": "FONTANEY 2",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "CREST-ALPE OSTAFA III",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "ALPE OSTAFA-COLLE SAREZZA II",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "LAGO CIARCERIO-ALPE BELVEDERE",
@@ -233,15 +233,15 @@
           },
           {
             "name": "FRACHEY-ALPE CIARCERIO",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "ALPE CIARCERIO",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "ALPE MANDRIA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "BETTAFORCA",
@@ -253,7 +253,7 @@
           },
           {
             "name": "FONTANEY 1",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "SANTANNA-BETTAFORCA",
@@ -261,11 +261,11 @@
           },
           {
             "name": "STAFAL-SANTANNA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "STAFAL-GABIET",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "GABIET-LAGO",
@@ -289,7 +289,7 @@
           },
           {
             "name": "MOOS",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "PIANALUNGA-CIMALEGNA-SALAT",
@@ -297,11 +297,11 @@
           },
           {
             "name": "ALAGNA-PIANALUNGA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "PIANALUNGA-BOCCHETTA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "WOLD 2",
@@ -313,7 +313,7 @@
           },
           {
             "name": "TAPIS ROULANT PIANALUNGA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "CIMALEGNA-SALATI",
@@ -323,15 +323,15 @@
         "pistes": [
           {
             "name": "DEL BOSCO",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "DEL LAGO",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "DEL MONTE",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "LIAISON",
@@ -355,11 +355,11 @@
           },
           {
             "name": "OSTAFA 1",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "SAREZZA",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "SAREZZA-CONTENERY",
@@ -391,7 +391,7 @@
           },
           {
             "name": "DIRETTA STAFAL",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "CHAMOIS",
@@ -423,7 +423,7 @@
           },
           {
             "name": "MOOS",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "SALATI",
@@ -455,7 +455,7 @@
           },
           {
             "name": "MULLERO",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "OLEN",
@@ -471,21 +471,21 @@
           },
           {
             "name": "MULLERO COMPETITION",
-            "status": "closed"
+            "status": "evaluating"
           },
           {
             "name": "RACCORDO COMPETITION",
-            "status": "closed"
+            "status": "evaluating"
           }
         ]
       },
       "avalanche": {
-        "level": 3,
-        "label": "Considerable",
-        "color": "#FF9800",
-        "emoji": "🟠",
-        "validFrom": "2026-12-23T16:00:00Z",
-        "validTo": "2026-12-24T16:00:00Z",
+        "level": 4,
+        "label": "High",
+        "color": "#F44336",
+        "emoji": "🔴",
+        "validFrom": "2026-12-24T16:00:00Z",
+        "validTo": "2026-12-25T16:00:00Z",
         "source": "EUREGIO (Tyrol-Trentino)",
         "url": "https://avalanche.report"
       },

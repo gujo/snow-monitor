@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T09:26:16.313Z",
+  "timestamp": "2026-12-27T16:25:56.559Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.5438327789306641,
+          "generationtime_ms": 0.6113052368164062,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T10:15",
+            "time": "2026-12-27T17:15",
             "interval": 900,
-            "temperature_2m": 1.8,
-            "apparent_temperature": -2.8,
+            "temperature_2m": 1.7,
+            "apparent_temperature": -3,
             "snowfall": 0,
-            "snow_depth": 0.69,
-            "weather_code": 1,
-            "wind_speed_10m": 11.8,
-            "wind_gusts_10m": 20.9
+            "snow_depth": 0.73,
+            "weather_code": 3,
+            "wind_speed_10m": 13.6,
+            "wind_gusts_10m": 26.6
           },
           "daily_units": {
             "time": "iso8601",
@@ -74,7 +74,7 @@
               0,
               0,
               0,
-              1.68,
+              4.2,
               6.86,
               13.72
             ]
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.6796121597290039,
+          "generationtime_ms": 0.6515979766845703,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T10:15",
+            "time": "2026-12-27T17:15",
             "interval": 900,
-            "temperature_2m": -0.2,
-            "apparent_temperature": -4.5,
+            "temperature_2m": -0.8,
+            "apparent_temperature": -4.8,
             "snowfall": 0,
-            "snow_depth": 0.82,
-            "weather_code": 1,
-            "wind_speed_10m": 8.2,
-            "wind_gusts_10m": 16.2
+            "snow_depth": 0.85,
+            "weather_code": 3,
+            "wind_speed_10m": 5.3,
+            "wind_gusts_10m": 21.2
           },
           "daily_units": {
             "time": "iso8601",
@@ -135,7 +135,7 @@
               0,
               0,
               0,
-              2.31,
+              5.67,
               4.69,
               10.08
             ]
@@ -144,7 +144,7 @@
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.6308555603027344,
+          "generationtime_ms": 0.9933710098266602,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T10:15",
+            "time": "2026-12-27T17:15",
             "interval": 900,
-            "temperature_2m": -4,
-            "apparent_temperature": -10.1,
+            "temperature_2m": -5.9,
+            "apparent_temperature": -13.3,
             "snowfall": 0,
             "snow_depth": 1,
-            "weather_code": 1,
-            "wind_speed_10m": 19.6,
-            "wind_gusts_10m": 51.5
+            "weather_code": 3,
+            "wind_speed_10m": 27.9,
+            "wind_gusts_10m": 47.5
           },
           "daily_units": {
             "time": "iso8601",
@@ -195,9 +195,9 @@
               0,
               0,
               0,
-              0.14,
-              4.69,
-              8.61,
+              0,
+              6.51,
+              8.19,
               18.55
             ]
           }
@@ -415,7 +415,7 @@
           },
           {
             "name": "JOLANDA 1",
-            "status": "open reserved"
+            "status": "open"
           },
           {
             "name": "ALPE RICKA",
@@ -484,8 +484,8 @@
         "label": "Considerable",
         "color": "#FF9800",
         "emoji": "🟠",
-        "validFrom": "2026-12-26T16:00:00Z",
-        "validTo": "2026-12-27T16:00:00Z",
+        "validFrom": "2026-12-27T16:00:00Z",
+        "validTo": "2026-12-28T16:00:00Z",
         "source": "EUREGIO (Tyrol-Trentino)",
         "url": "https://avalanche.report"
       },

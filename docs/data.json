@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T02:34:14.948Z",
+  "timestamp": "2026-12-27T09:26:16.313Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.3713369369506836,
+          "generationtime_ms": 0.5438327789306641,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T03:30",
+            "time": "2026-12-27T10:15",
             "interval": 900,
-            "temperature_2m": 0.5,
-            "apparent_temperature": -3.5,
+            "temperature_2m": 1.8,
+            "apparent_temperature": -2.8,
             "snowfall": 0,
             "snow_depth": 0.69,
-            "weather_code": 3,
-            "wind_speed_10m": 7.6,
-            "wind_gusts_10m": 14
+            "weather_code": 1,
+            "wind_speed_10m": 11.8,
+            "wind_gusts_10m": 20.9
           },
           "daily_units": {
             "time": "iso8601",
@@ -74,16 +74,16 @@
               0,
               0,
               0,
-              2.52,
-              7.14,
-              2.24
+              1.68,
+              6.86,
+              13.72
             ]
           }
         },
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.4488229751586914,
+          "generationtime_ms": 0.6796121597290039,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T03:30",
+            "time": "2026-12-27T10:15",
             "interval": 900,
-            "temperature_2m": 2.6,
-            "apparent_temperature": -1.8,
+            "temperature_2m": -0.2,
+            "apparent_temperature": -4.5,
             "snowfall": 0,
-            "snow_depth": 0.77,
-            "weather_code": 3,
-            "wind_speed_10m": 8.4,
-            "wind_gusts_10m": 15.8
+            "snow_depth": 0.82,
+            "weather_code": 1,
+            "wind_speed_10m": 8.2,
+            "wind_gusts_10m": 16.2
           },
           "daily_units": {
             "time": "iso8601",
@@ -135,16 +135,16 @@
               0,
               0,
               0,
-              3.99,
-              4.48,
-              0.77
+              2.31,
+              4.69,
+              10.08
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.34809112548828125,
+          "generationtime_ms": 0.6308555603027344,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-27T03:30",
+            "time": "2026-12-27T10:15",
             "interval": 900,
-            "temperature_2m": 0.5,
-            "apparent_temperature": -5.4,
+            "temperature_2m": -4,
+            "apparent_temperature": -10.1,
             "snowfall": 0,
             "snow_depth": 1,
-            "weather_code": 3,
-            "wind_speed_10m": 17.7,
-            "wind_gusts_10m": 41
+            "weather_code": 1,
+            "wind_speed_10m": 19.6,
+            "wind_gusts_10m": 51.5
           },
           "daily_units": {
             "time": "iso8601",
@@ -195,10 +195,10 @@
               0,
               0,
               0,
-              0,
-              4.51,
+              0.14,
+              4.69,
               8.61,
-              6.93
+              18.55
             ]
           }
         }
@@ -351,7 +351,7 @@
           },
           {
             "name": "OSTAFA 2",
-            "status": "open reserved"
+            "status": "open"
           },
           {
             "name": "OSTAFA 1",

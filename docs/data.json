@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T07:07:51.456Z",
+  "timestamp": "2026-12-28T17:42:15.228Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.4423856735229492,
+          "generationtime_ms": 0.7493495941162109,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-28T08:00",
+            "time": "2026-12-28T18:30",
             "interval": 900,
-            "temperature_2m": 0.1,
-            "apparent_temperature": -4.3,
+            "temperature_2m": 3.7,
+            "apparent_temperature": -0.8,
             "snowfall": 0,
-            "snow_depth": 0.75,
-            "weather_code": 1,
-            "wind_speed_10m": 11.5,
-            "wind_gusts_10m": 19.4
+            "snow_depth": 0.72,
+            "weather_code": 0,
+            "wind_speed_10m": 12,
+            "wind_gusts_10m": 20.2
           },
           "daily_units": {
             "time": "iso8601",
@@ -73,9 +73,9 @@
               0,
               0,
               0,
-              5.04,
-              6.11,
-              12.48,
+              2.24,
+              9.94,
+              14.32,
               1.26
             ]
           }
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.8444786071777344,
+          "generationtime_ms": 1.1228322982788086,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-28T08:00",
+            "time": "2026-12-28T18:30",
             "interval": 900,
-            "temperature_2m": -0.3,
-            "apparent_temperature": -4.9,
+            "temperature_2m": 2.5,
+            "apparent_temperature": -2.1,
             "snowfall": 0,
-            "snow_depth": 0.87,
-            "weather_code": 1,
-            "wind_speed_10m": 11.1,
-            "wind_gusts_10m": 19.4
+            "snow_depth": 0.84,
+            "weather_code": 0,
+            "wind_speed_10m": 10.1,
+            "wind_gusts_10m": 18
           },
           "daily_units": {
             "time": "iso8601",
@@ -134,9 +134,9 @@
               0,
               0,
               0,
-              6.09,
-              6.77,
-              7.05,
+              3.78,
+              10.36,
+              10.08,
               1.82
             ]
           }
@@ -144,7 +144,7 @@
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.8668899536132812,
+          "generationtime_ms": 0.680088996887207,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-28T08:00",
+            "time": "2026-12-28T18:30",
             "interval": 900,
-            "temperature_2m": -1.6,
-            "apparent_temperature": -7.2,
+            "temperature_2m": -0.6,
+            "apparent_temperature": -6.5,
             "snowfall": 0,
-            "snow_depth": 1,
-            "weather_code": 1,
-            "wind_speed_10m": 17.4,
-            "wind_gusts_10m": 40.3
+            "snow_depth": 0.99,
+            "weather_code": 0,
+            "wind_speed_10m": 18.2,
+            "wind_gusts_10m": 43.9
           },
           "daily_units": {
             "time": "iso8601",
@@ -194,10 +194,10 @@
               0,
               0,
               0,
-              0,
-              7.84,
-              8.21,
-              14.72,
+              0.07,
+              5.53,
+              11.55,
+              17.25,
               3.85
             ]
           }
@@ -484,8 +484,8 @@
         "label": "Considerable",
         "color": "#FF9800",
         "emoji": "🟠",
-        "validFrom": "2026-12-27T16:00:00Z",
-        "validTo": "2026-12-28T16:00:00Z",
+        "validFrom": "2026-12-28T16:00:00Z",
+        "validTo": "2026-12-29T16:00:00Z",
         "source": "EUREGIO (Tyrol-Trentino)",
         "url": "https://avalanche.report"
       },

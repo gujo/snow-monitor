@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T22:31:18.198Z",
+  "timestamp": "2026-12-30T02:59:33.953Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.44608116149902344,
+          "generationtime_ms": 0.6527900695800781,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-29T23:30",
+            "time": "2026-12-30T03:45",
             "interval": 900,
-            "temperature_2m": -2.2,
-            "apparent_temperature": -6.1,
+            "temperature_2m": -1.6,
+            "apparent_temperature": -5.6,
             "snowfall": 0,
-            "snow_depth": 0.71,
+            "snow_depth": 0.72,
             "weather_code": 0,
-            "wind_speed_10m": 5.6,
-            "wind_gusts_10m": 8.3
+            "wind_speed_10m": 5.7,
+            "wind_gusts_10m": 7.9
           },
           "daily_units": {
             "time": "iso8601",
@@ -55,7 +55,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-26",
               "2026-12-27",
               "2026-12-28",
               "2026-12-29",
@@ -64,26 +63,27 @@
               "2027-01-01",
               "2027-01-02",
               "2027-01-03",
-              "2027-01-04"
+              "2027-01-04",
+              "2027-01-05"
             ],
             "snowfall_sum": [
               0,
               0,
               0,
               0,
-              0,
-              3.92,
+              2.05,
               14.91,
               13.79,
               1.47,
-              0
+              0,
+              4.69
             ]
           }
         },
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.29718875885009766,
+          "generationtime_ms": 1.6472339630126953,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-29T23:30",
+            "time": "2026-12-30T03:45",
             "interval": 900,
-            "temperature_2m": -1.7,
-            "apparent_temperature": -6.3,
+            "temperature_2m": -1.6,
+            "apparent_temperature": -6,
             "snowfall": 0,
             "snow_depth": 0.84,
             "weather_code": 0,
-            "wind_speed_10m": 9.4,
-            "wind_gusts_10m": 18.7
+            "wind_speed_10m": 7.6,
+            "wind_gusts_10m": 13
           },
           "daily_units": {
             "time": "iso8601",
@@ -116,7 +116,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-26",
               "2026-12-27",
               "2026-12-28",
               "2026-12-29",
@@ -125,26 +124,27 @@
               "2027-01-01",
               "2027-01-02",
               "2027-01-03",
-              "2027-01-04"
+              "2027-01-04",
+              "2027-01-05"
             ],
             "snowfall_sum": [
               0,
               0,
               0,
               0,
-              0,
-              4.83,
+              2.62,
               14.98,
               17.78,
               2.59,
-              0
+              0,
+              5.46
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.2999305725097656,
+          "generationtime_ms": 0.35631656646728516,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-29T23:30",
+            "time": "2026-12-30T03:45",
             "interval": 900,
-            "temperature_2m": -2.2,
-            "apparent_temperature": -7.5,
+            "temperature_2m": -2.4,
+            "apparent_temperature": -7.9,
             "snowfall": 0,
             "snow_depth": 0.97,
             "weather_code": 0,
-            "wind_speed_10m": 12.6,
-            "wind_gusts_10m": 33.1
+            "wind_speed_10m": 13.9,
+            "wind_gusts_10m": 34.6
           },
           "daily_units": {
             "time": "iso8601",
@@ -177,7 +177,6 @@
           },
           "daily": {
             "time": [
-              "2026-12-26",
               "2026-12-27",
               "2026-12-28",
               "2026-12-29",
@@ -186,19 +185,20 @@
               "2027-01-01",
               "2027-01-02",
               "2027-01-03",
-              "2027-01-04"
+              "2027-01-04",
+              "2027-01-05"
             ],
             "snowfall_sum": [
               0,
               0,
               0,
               0,
-              0,
-              5.21,
+              3.78,
               15.4,
               17.78,
               0.98,
-              0
+              0,
+              8.33
             ]
           }
         }

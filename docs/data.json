@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T02:59:33.953Z",
+  "timestamp": "2026-12-30T10:24:22.067Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.6527900695800781,
+          "generationtime_ms": 0.31113624572753906,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-30T03:45",
+            "time": "2026-12-30T11:15",
             "interval": 900,
-            "temperature_2m": -1.6,
-            "apparent_temperature": -5.6,
+            "temperature_2m": -3.1,
+            "apparent_temperature": -6.9,
             "snowfall": 0,
-            "snow_depth": 0.72,
-            "weather_code": 0,
-            "wind_speed_10m": 5.7,
-            "wind_gusts_10m": 7.9
+            "snow_depth": 0.68,
+            "weather_code": 3,
+            "wind_speed_10m": 4.2,
+            "wind_gusts_10m": 9
           },
           "daily_units": {
             "time": "iso8601",
@@ -71,19 +71,19 @@
               0,
               0,
               0,
-              2.05,
-              14.91,
-              13.79,
-              1.47,
+              3.38,
+              16.17,
+              9.94,
               0,
-              4.69
+              0,
+              2.31
             ]
           }
         },
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 1.6472339630126953,
+          "generationtime_ms": 0.27239322662353516,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-30T03:45",
+            "time": "2026-12-30T11:15",
             "interval": 900,
-            "temperature_2m": -1.6,
-            "apparent_temperature": -6,
+            "temperature_2m": -2.3,
+            "apparent_temperature": -6.4,
             "snowfall": 0,
-            "snow_depth": 0.84,
-            "weather_code": 0,
-            "wind_speed_10m": 7.6,
-            "wind_gusts_10m": 13
+            "snow_depth": 0.8,
+            "weather_code": 3,
+            "wind_speed_10m": 5.4,
+            "wind_gusts_10m": 10.8
           },
           "daily_units": {
             "time": "iso8601",
@@ -132,19 +132,19 @@
               0,
               0,
               0,
-              2.62,
-              14.98,
-              17.78,
-              2.59,
+              3.64,
+              16.52,
+              13.51,
               0,
-              5.46
+              0,
+              2.94
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.35631656646728516,
+          "generationtime_ms": 0.3628730773925781,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2026-12-30T03:45",
+            "time": "2026-12-30T11:15",
             "interval": 900,
-            "temperature_2m": -2.4,
-            "apparent_temperature": -7.9,
+            "temperature_2m": -2.9,
+            "apparent_temperature": -8.3,
             "snowfall": 0,
             "snow_depth": 0.97,
-            "weather_code": 0,
-            "wind_speed_10m": 13.9,
-            "wind_gusts_10m": 34.6
+            "weather_code": 3,
+            "wind_speed_10m": 13,
+            "wind_gusts_10m": 37.4
           },
           "daily_units": {
             "time": "iso8601",
@@ -193,12 +193,12 @@
               0,
               0,
               0,
-              3.78,
-              15.4,
-              17.78,
-              0.98,
-              0,
-              8.33
+              3.71,
+              16.94,
+              16.1,
+              0.35,
+              0.07,
+              6.86
             ]
           }
         }

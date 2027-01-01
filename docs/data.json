@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T06:42:39.045Z",
+  "timestamp": "2027-01-01T15:24:27.866Z",
   "resorts": [
     {
       "resort": {
@@ -22,7 +22,7 @@
         "bottom": {
           "latitude": 45.837395,
           "longitude": 7.734346,
-          "generationtime_ms": 0.6253719329833984,
+          "generationtime_ms": 0.36704540252685547,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -39,15 +39,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2027-01-01T07:30",
+            "time": "2027-01-01T16:15",
             "interval": 900,
-            "temperature_2m": -6.4,
-            "apparent_temperature": -11,
-            "snowfall": 0,
-            "snow_depth": 0.79,
-            "weather_code": 0,
-            "wind_speed_10m": 7.7,
-            "wind_gusts_10m": 15.5
+            "temperature_2m": -5.2,
+            "apparent_temperature": -9.8,
+            "snowfall": 0.28,
+            "snow_depth": 0.81,
+            "weather_code": 73,
+            "wind_speed_10m": 10.7,
+            "wind_gusts_10m": 18.7
           },
           "daily_units": {
             "time": "iso8601",
@@ -70,8 +70,8 @@
               0,
               0,
               1.75,
-              13.65,
-              3.69,
+              11.06,
+              0.21,
               0,
               0,
               0,
@@ -83,7 +83,7 @@
         "mid": {
           "latitude": 45.819668,
           "longitude": 7.732164,
-          "generationtime_ms": 0.4742145538330078,
+          "generationtime_ms": 0.3485679626464844,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -100,15 +100,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2027-01-01T07:30",
+            "time": "2027-01-01T16:15",
             "interval": 900,
-            "temperature_2m": -8.8,
-            "apparent_temperature": -13.4,
-            "snowfall": 0,
-            "snow_depth": 0.92,
-            "weather_code": 0,
+            "temperature_2m": -8.4,
+            "apparent_temperature": -12.5,
+            "snowfall": 0.28,
+            "snow_depth": 0.94,
+            "weather_code": 73,
             "wind_speed_10m": 5.6,
-            "wind_gusts_10m": 12.2
+            "wind_gusts_10m": 9.7
           },
           "daily_units": {
             "time": "iso8601",
@@ -131,20 +131,20 @@
               0,
               0,
               2.24,
-              13.72,
-              4.24,
+              10.78,
+              0.21,
               0,
               0,
               0,
               0,
-              0
+              2.45
             ]
           }
         },
         "top": {
           "latitude": 45.83499,
           "longitude": 7.7744794,
-          "generationtime_ms": 0.9778738021850586,
+          "generationtime_ms": 0.3209114074707031,
           "utc_offset_seconds": 3600,
           "timezone": "Europe/Rome",
           "timezone_abbreviation": "GMT+1",
@@ -161,15 +161,15 @@
             "wind_gusts_10m": "km/h"
           },
           "current": {
-            "time": "2027-01-01T07:30",
+            "time": "2027-01-01T16:15",
             "interval": 900,
-            "temperature_2m": -12.1,
-            "apparent_temperature": -18.9,
-            "snowfall": 0,
-            "snow_depth": 1.04,
-            "weather_code": 0,
-            "wind_speed_10m": 20,
-            "wind_gusts_10m": 51.1
+            "temperature_2m": -11,
+            "apparent_temperature": -15.5,
+            "snowfall": 0.28,
+            "snow_depth": 1.05,
+            "weather_code": 73,
+            "wind_speed_10m": 7.3,
+            "wind_gusts_10m": 39.6
           },
           "daily_units": {
             "time": "iso8601",
@@ -192,13 +192,13 @@
               0,
               0.07,
               2.52,
-              14.63,
-              4.57,
+              12.04,
+              0.21,
+              0,
+              0,
               0.07,
-              0,
-              0,
-              0,
-              0.21
+              0.35,
+              9.8
             ]
           }
         }
@@ -210,7 +210,7 @@
         "runsTotal": null,
         "kmOpen": null,
         "baseDepth": 0,
-        "summitDepth": 35,
+        "summitDepth": 39,
         "condition": null
       },
       "skirama": {
@@ -317,7 +317,7 @@
           },
           {
             "name": "CIMALEGNA-SALATI",
-            "status": "evaluating"
+            "status": "closed"
           }
         ],
         "pistes": [
@@ -351,7 +351,7 @@
           },
           {
             "name": "OSTAFA 2",
-            "status": "open"
+            "status": "closed"
           },
           {
             "name": "OSTAFA 1",
@@ -407,7 +407,7 @@
           },
           {
             "name": "SEEHORN",
-            "status": "closed"
+            "status": "open"
           },
           {
             "name": "JOLANDA parte alta",
@@ -471,11 +471,11 @@
           },
           {
             "name": "MULLERO COMPETITION",
-            "status": "open reserved"
+            "status": "open"
           },
           {
             "name": "RACCORDO COMPETITION",
-            "status": "open reserved"
+            "status": "open"
           }
         ]
       },

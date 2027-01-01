@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T15:24:27.866Z",
+  "timestamp": "2027-01-01T21:45:20.149Z",
   "resorts": [
     {
       "resort": {
@@ -19,189 +19,9 @@
         "liftScheduleUrl": "https://monterosaski.eu/en/schedules-monterosa-ski-area-19384"
       },
       "weather": {
-        "bottom": {
-          "latitude": 45.837395,
-          "longitude": 7.734346,
-          "generationtime_ms": 0.36704540252685547,
-          "utc_offset_seconds": 3600,
-          "timezone": "Europe/Rome",
-          "timezone_abbreviation": "GMT+1",
-          "elevation": 1568,
-          "current_units": {
-            "time": "iso8601",
-            "interval": "seconds",
-            "temperature_2m": "°C",
-            "apparent_temperature": "°C",
-            "snowfall": "cm",
-            "snow_depth": "m",
-            "weather_code": "wmo code",
-            "wind_speed_10m": "km/h",
-            "wind_gusts_10m": "km/h"
-          },
-          "current": {
-            "time": "2027-01-01T16:15",
-            "interval": 900,
-            "temperature_2m": -5.2,
-            "apparent_temperature": -9.8,
-            "snowfall": 0.28,
-            "snow_depth": 0.81,
-            "weather_code": 73,
-            "wind_speed_10m": 10.7,
-            "wind_gusts_10m": 18.7
-          },
-          "daily_units": {
-            "time": "iso8601",
-            "snowfall_sum": "cm"
-          },
-          "daily": {
-            "time": [
-              "2026-12-29",
-              "2026-12-30",
-              "2026-12-31",
-              "2027-01-01",
-              "2027-01-02",
-              "2027-01-03",
-              "2027-01-04",
-              "2027-01-05",
-              "2027-01-06",
-              "2027-01-07"
-            ],
-            "snowfall_sum": [
-              0,
-              0,
-              1.75,
-              11.06,
-              0.21,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          }
-        },
-        "mid": {
-          "latitude": 45.819668,
-          "longitude": 7.732164,
-          "generationtime_ms": 0.3485679626464844,
-          "utc_offset_seconds": 3600,
-          "timezone": "Europe/Rome",
-          "timezone_abbreviation": "GMT+1",
-          "elevation": 2146,
-          "current_units": {
-            "time": "iso8601",
-            "interval": "seconds",
-            "temperature_2m": "°C",
-            "apparent_temperature": "°C",
-            "snowfall": "cm",
-            "snow_depth": "m",
-            "weather_code": "wmo code",
-            "wind_speed_10m": "km/h",
-            "wind_gusts_10m": "km/h"
-          },
-          "current": {
-            "time": "2027-01-01T16:15",
-            "interval": 900,
-            "temperature_2m": -8.4,
-            "apparent_temperature": -12.5,
-            "snowfall": 0.28,
-            "snow_depth": 0.94,
-            "weather_code": 73,
-            "wind_speed_10m": 5.6,
-            "wind_gusts_10m": 9.7
-          },
-          "daily_units": {
-            "time": "iso8601",
-            "snowfall_sum": "cm"
-          },
-          "daily": {
-            "time": [
-              "2026-12-29",
-              "2026-12-30",
-              "2026-12-31",
-              "2027-01-01",
-              "2027-01-02",
-              "2027-01-03",
-              "2027-01-04",
-              "2027-01-05",
-              "2027-01-06",
-              "2027-01-07"
-            ],
-            "snowfall_sum": [
-              0,
-              0,
-              2.24,
-              10.78,
-              0.21,
-              0,
-              0,
-              0,
-              0,
-              2.45
-            ]
-          }
-        },
-        "top": {
-          "latitude": 45.83499,
-          "longitude": 7.7744794,
-          "generationtime_ms": 0.3209114074707031,
-          "utc_offset_seconds": 3600,
-          "timezone": "Europe/Rome",
-          "timezone_abbreviation": "GMT+1",
-          "elevation": 2705,
-          "current_units": {
-            "time": "iso8601",
-            "interval": "seconds",
-            "temperature_2m": "°C",
-            "apparent_temperature": "°C",
-            "snowfall": "cm",
-            "snow_depth": "m",
-            "weather_code": "wmo code",
-            "wind_speed_10m": "km/h",
-            "wind_gusts_10m": "km/h"
-          },
-          "current": {
-            "time": "2027-01-01T16:15",
-            "interval": 900,
-            "temperature_2m": -11,
-            "apparent_temperature": -15.5,
-            "snowfall": 0.28,
-            "snow_depth": 1.05,
-            "weather_code": 73,
-            "wind_speed_10m": 7.3,
-            "wind_gusts_10m": 39.6
-          },
-          "daily_units": {
-            "time": "iso8601",
-            "snowfall_sum": "cm"
-          },
-          "daily": {
-            "time": [
-              "2026-12-29",
-              "2026-12-30",
-              "2026-12-31",
-              "2027-01-01",
-              "2027-01-02",
-              "2027-01-03",
-              "2027-01-04",
-              "2027-01-05",
-              "2027-01-06",
-              "2027-01-07"
-            ],
-            "snowfall_sum": [
-              0,
-              0.07,
-              2.52,
-              12.04,
-              0.21,
-              0,
-              0,
-              0.07,
-              0.35,
-              9.8
-            ]
-          }
-        }
+        "bottom": null,
+        "mid": null,
+        "top": null
       },
       "lifts": {
         "liftsOpen": null,
@@ -317,7 +137,7 @@
           },
           {
             "name": "CIMALEGNA-SALATI",
-            "status": "closed"
+            "status": "open"
           }
         ],
         "pistes": [
@@ -484,8 +304,8 @@
         "label": "Considerable",
         "color": "#FF9800",
         "emoji": "🟠",
-        "validFrom": "2026-12-31T16:00:00Z",
-        "validTo": "2027-01-01T16:00:00Z",
+        "validFrom": "2027-01-01T16:00:00Z",
+        "validTo": "2027-01-02T16:00:00Z",
         "source": "EUREGIO (Tyrol-Trentino)",
         "url": "https://avalanche.report"
       },

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T21:45:20.149Z",
+  "timestamp": "2027-01-02T02:13:50.749Z",
   "resorts": [
     {
       "resort": {
@@ -19,9 +19,189 @@
         "liftScheduleUrl": "https://monterosaski.eu/en/schedules-monterosa-ski-area-19384"
       },
       "weather": {
-        "bottom": null,
-        "mid": null,
-        "top": null
+        "bottom": {
+          "latitude": 45.837395,
+          "longitude": 7.734346,
+          "generationtime_ms": 1.0540485382080078,
+          "utc_offset_seconds": 3600,
+          "timezone": "Europe/Rome",
+          "timezone_abbreviation": "GMT+1",
+          "elevation": 1568,
+          "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "°C",
+            "apparent_temperature": "°C",
+            "snowfall": "cm",
+            "snow_depth": "m",
+            "weather_code": "wmo code",
+            "wind_speed_10m": "km/h",
+            "wind_gusts_10m": "km/h"
+          },
+          "current": {
+            "time": "2027-01-02T03:00",
+            "interval": 900,
+            "temperature_2m": -2.3,
+            "apparent_temperature": -6.9,
+            "snowfall": 0,
+            "snow_depth": 0.8,
+            "weather_code": 71,
+            "wind_speed_10m": 12.9,
+            "wind_gusts_10m": 24.8
+          },
+          "daily_units": {
+            "time": "iso8601",
+            "snowfall_sum": "cm"
+          },
+          "daily": {
+            "time": [
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01",
+              "2027-01-02",
+              "2027-01-03",
+              "2027-01-04",
+              "2027-01-05",
+              "2027-01-06",
+              "2027-01-07",
+              "2027-01-08"
+            ],
+            "snowfall_sum": [
+              0,
+              1.75,
+              10.64,
+              2.52,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        },
+        "mid": {
+          "latitude": 45.819668,
+          "longitude": 7.732164,
+          "generationtime_ms": 0.670313835144043,
+          "utc_offset_seconds": 3600,
+          "timezone": "Europe/Rome",
+          "timezone_abbreviation": "GMT+1",
+          "elevation": 2146,
+          "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "°C",
+            "apparent_temperature": "°C",
+            "snowfall": "cm",
+            "snow_depth": "m",
+            "weather_code": "wmo code",
+            "wind_speed_10m": "km/h",
+            "wind_gusts_10m": "km/h"
+          },
+          "current": {
+            "time": "2027-01-02T03:00",
+            "interval": 900,
+            "temperature_2m": -5.8,
+            "apparent_temperature": -10.5,
+            "snowfall": 0.07,
+            "snow_depth": 0.93,
+            "weather_code": 71,
+            "wind_speed_10m": 11.3,
+            "wind_gusts_10m": 20.2
+          },
+          "daily_units": {
+            "time": "iso8601",
+            "snowfall_sum": "cm"
+          },
+          "daily": {
+            "time": [
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01",
+              "2027-01-02",
+              "2027-01-03",
+              "2027-01-04",
+              "2027-01-05",
+              "2027-01-06",
+              "2027-01-07",
+              "2027-01-08"
+            ],
+            "snowfall_sum": [
+              0,
+              2.24,
+              10.57,
+              3.08,
+              0,
+              0,
+              0,
+              0,
+              2.45,
+              3.92
+            ]
+          }
+        },
+        "top": {
+          "latitude": 45.83499,
+          "longitude": 7.7744794,
+          "generationtime_ms": 0.5755424499511719,
+          "utc_offset_seconds": 3600,
+          "timezone": "Europe/Rome",
+          "timezone_abbreviation": "GMT+1",
+          "elevation": 2705,
+          "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "°C",
+            "apparent_temperature": "°C",
+            "snowfall": "cm",
+            "snow_depth": "m",
+            "weather_code": "wmo code",
+            "wind_speed_10m": "km/h",
+            "wind_gusts_10m": "km/h"
+          },
+          "current": {
+            "time": "2027-01-02T03:00",
+            "interval": 900,
+            "temperature_2m": -9.8,
+            "apparent_temperature": -17.5,
+            "snowfall": 0.07,
+            "snow_depth": 1.12,
+            "weather_code": 71,
+            "wind_speed_10m": 30.5,
+            "wind_gusts_10m": 70.9
+          },
+          "daily_units": {
+            "time": "iso8601",
+            "snowfall_sum": "cm"
+          },
+          "daily": {
+            "time": [
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01",
+              "2027-01-02",
+              "2027-01-03",
+              "2027-01-04",
+              "2027-01-05",
+              "2027-01-06",
+              "2027-01-07",
+              "2027-01-08"
+            ],
+            "snowfall_sum": [
+              0.07,
+              2.52,
+              11.62,
+              4.27,
+              0,
+              0,
+              0,
+              0,
+              9.8,
+              2.73
+            ]
+          }
+        }
       },
       "lifts": {
         "liftsOpen": null,
